@@ -1,0 +1,448 @@
+ /* ============== Global Reset ============== */
+
+/* Animated gradient background for body */
+body {
+  background: linear-gradient(-45deg, #ff9966, #ff5e62, #273749, #0a333f);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #333;
+}
+
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Dark mode version */
+body.dark {
+  background: linear-gradient(-45deg, #121212, #2c3e50, #1f1f1f, #34495e);
+  background-size: 400% 400%;
+}
+
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* behind content */
+  top: 0;
+  left: 0;
+}
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* Slide in from bottom */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.skill-card, .project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover, .project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.upload-label {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #007BFF;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.upload-label:hover {
+  background-color: #0056b3;
+}
+
+body.dark .upload-label {
+  background-color: #f4f4f4;
+  color: #121212;
+}
+
+body.dark .upload-label:hover {
+  background-color: #ddd;
+}
+
+.upload-label {
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(255,255,255,0.2);
+  transition: height 0.3s;
+}
+
+.upload-label:hover::after {
+  height: 100%;
+}
+header.shrink {
+  padding: 0.5rem 2rem;
+  font-size: 0.9rem;
+  transition: padding 0.3s ease;
+}
+.skills-grid, .projects-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional variants for left/right */
+.reveal-left {
+  transform: translateX(-40px);
+}
+.reveal-left.active {
+  transform: translateX(0);
+}
+.reveal-right {
+  transform: translateX(40px);
+}
+.reveal-right.active {
+  transform: translateX(0);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+#profile {
+  background-image: url('your-background.jpg');
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: #fff;
+}
+
+#profile::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 0;
+}
+
+#profile h2,
+#profile .tagline {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
+#profile .profile-info,
+#profile .profile-photo {
+  position: relative;
+  z-index: 1;
+}
+.text-box {
+  background: rgba(0, 0, 0, 0.5); /* dark semi-transparent box */
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+body.dark section h2,
+body.dark section p {
+  color: #f4f4f4;
+}
+
+
+/* Dark mode */
+body.dark {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+/* ============== Header ============== */
+header {
+   background: #007BFF;
+  color: #fff;
+  padding: 0.5rem 1rem;  /* ↓ smaller top/bottom padding */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+/* Theme and menu toggle buttons */
+#theme-toggle,
+.menu-toggle {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: transform 0.2s;
+}
+
+#theme-toggle:hover,
+.menu-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* Dark mode header */
+body.dark header {
+  background: #1f1f1f;
+}
+
+/* ============== Navigation ============== */
+nav {
+  background: #007BFF;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+}
+
+nav li a {
+  display: block;
+  padding: 1rem 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+nav li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Dark mode nav */
+body.dark nav {
+  background: #1f1f1f;
+}
+
+body.dark nav li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive nav (hidden until menu-toggle clicked) */
+nav {
+  display: none;
+  flex-direction: column;
+}
+
+nav.active {
+  display: flex;
+}
+
+/* ============== Profile Section ============== */
+.profile-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #007BFF;
+  margin-bottom: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.profile-photo:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.4);
+}
+
+body.dark .profile-photo {
+  border: 4px solid #f4f4f4;
+}
+
+.profile-info h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #6b72d4;
+}
+
+body.dark .tagline {
+  color: #ccc;
+}
+
+/* ============== Sections ============== */
+section {
+  padding: 3rem 1rem;
+}
+#about p {
+  text-align: justify;       /* justify alignment */
+  text-justify: inter-word;  /* makes spacing even */
+  font-size: 1rem;           /* adjust as you like */
+  line-height: 1.6;          /* better readability */
+  margin-bottom: 1rem;
+}
+
+#about a {
+  color: #ffd700;            /* link stands out */
+  text-decoration: underline;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* ============== Skills Grid ============== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+.skill-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+body.dark .skill-card {
+  background: #1f1f1f;
+  color: #f4f4f4;
+}
+
+/* ============== Projects Grid ============== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+body.dark .project-card {
+  background: #1f1f1f;
+  color: #f4f4f4;
+}
+
+/* ============== Contact ============== */
+#contact p {
+  font-size: 1.1rem;
+}
+
+/* ============== Footer ============== */
+footer {
+  background: #007BFF;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+body.dark footer {
+  background: #1f1f1f;
+}
+
+/* ============== Reveal Animation ============== */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============== Media Queries ============== */
+@media (min-width: 768px) {
+  nav {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: row;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .profile-section {
+    text-align: left;
+  }
+
+  .profile-section .profile-info {
+    margin-left: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav li a {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}

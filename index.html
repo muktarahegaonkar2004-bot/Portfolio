@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#profile"><b>Profile</a></li></b>
+      <li><a href="#about"><b>About</a></li></b>
+      <li><a href="#skills"><b> Skills</a></li></b>
+      <li><a href="#projects"><b>Projects</a></li></b>
+      <li><a href="#contact"><b>Contact</a></li></b>
+    </ul>
+  </nav>
+
+  
+   <!-- Profile Section -->
+<section id="profile" class="profile-section reveal">
+  <img id="profile-img"
+       src="https://via.placeholder.com/200"
+       alt="Your Profile Photo"
+       class="profile-photo" />
+  <div class="profile-info">
+    <h2>Mukta Rahegaonkar</h2>
+    <p class="tagline"><b>Web Developer | Designer | Problem Solver</p></b>
+    <!-- Upload button -->
+    <label for="upload-photo" class="upload-label">Upload Photo</label>
+    <input type="file" id="upload-photo" accept="image/*" hidden>
+  </div>
+</section>
+
+   
+
+  <main>
+      <section id="about" class="reveal">
+  <u><h1>About Me</h1></u><br>
+  <h4>
+    <p>
+      I’m a full-stack web developer passionate about building responsive and accessible websites. With a B.Tech in Computer Engineering from DBATU and experience in HTML, CSS, JavaScript, React, and Node.js, I enjoy transforming ideas into high-quality digital products.
+    </p>
+    <p>
+      Highlights include building an AI-driven meme authorship detection system for a national hackathon and optimizing page load times by 50% for a major client. Currently I’m expanding my skills in MERN stack development and interactive UI animations.
+    </p>
+    <p>
+      I value clean code, open communication, and user-centric design. I’m always open to new challenges and collaborations—feel free to <a href="#contact">get in touch!</a>
+    </p>
+  </h4>
+</section>
+
+
+    <section id="skills" class="reveal">
+      <u><h2>Skills</h2></u>
+      <div class="skills-grid">
+        <h3>
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React</div>
+         <div class="skill-card">Java</div>
+          <div class="skill-card">Python</div>
+           <div class="skill-card">PHP</div>
+          </h3>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <u><h2>Projects</h2></u>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="women.jpg" alt="Project 1 Screenshot" style="height:390px;">
+          <h3>Women Safety Device</h3>
+          <p> An IoT-based technological solution aimed at ensuring women's safety.
+Developed an IoT-based women safety device to enhance safety and security for women.
+Designed with features like GPS tracking, panic button, and alert notifications.
+</p>
+        </div>
+        <div class="project-card">
+          <img src="meme.png" alt="Project 2 Screenshot" >
+          <h3> AI-Driven Contextual Meme Authorship Attribution System</h3>
+          <p> The goal of this system is to identify and attribute the original creator (author) of a meme based on its content, style, and contextual metadata using AI and NLP techniques.
+Technologies: Python, NLP (BERT/spaCy), OpenCV, Tesseract OCR, Flask, ML (SVM/Random Forest), Explainable AI.
+</p>
+        </div>
+        <div class="project-card">
+          <img src="grading.png" alt="Project 3 Screenshot">
+          <h3>AI-powered handwriting recognition and grading system for exams</h3>
+          <p>The goal is to automatically recognize and convert handwritten exam answers into digital text and provide accurate grading based on predefined answer keys or rubrics, improving assessment efficiency and reducing manual effort.
+Technologies: Python, OpenCV, Tesseract OCR, NLP (for answer understanding and semantic comparison), Machine Learning (SVM/Random Forest/Deep Learning), Flask (for web interface), and Explainable AI (for transparent grading decisions).
+</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <p>Email: muktarahegaonkar@gmail.com</p>
+      <p>Phone: 9579712363</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mukta Rahegaonkar</p>
+  </footer>
+<!-- Particle background -->
+<div id="particles-js"></div>
+  <script src="script.js"></script>
+  <!-- Particle background container -->
+<div id="particles-js"></div>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+  particlesJS("particles-js", {
+    "particles": {
+      "number": { "value": 80 },
+      "size": { "value": 3 },
+      "move": { "speed": 2 },
+      "line_linked": { "enable": true },
+      "color": { "value": "#007BFF" }
+    }
+  });
+</script>
+</body>
+</html>
